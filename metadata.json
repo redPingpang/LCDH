@@ -1,0 +1,5 @@
+{
+  "name": "Intelligent Agent Assistant",
+  "description": "A React-based intelligent customer service workbench featuring real-time SOP navigation, script recommendation, and a backend configuration system for business process management.",
+  "requestFramePermissions": []
+}
